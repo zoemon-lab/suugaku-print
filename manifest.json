@@ -1,0 +1,27 @@
+{
+  "name": "スウガクプリント｜中学数学の問題プリント",
+  "short_name": "スウガクプリント",
+  "description": "中1〜中3の約40種類の問題（正負の数・文字式・方程式・比例反比例・おうぎ形・立体・データ・式の計算・連立方程式・一次関数・多角形の角・確率・四分位数・展開・因数分解・平方根・二次方程式・y=ax²・相似・三平方・円周角）を、レベル1〜3で",
+  "id": "/suugaku-print/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1d4ed8",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
